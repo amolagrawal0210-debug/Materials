@@ -1,0 +1,64 @@
+{
+  "asset_id": "tf5_modern_arch",
+  "display_name": "Modern Arch",
+  "asset_type": "block",
+  "category": "architectural_component",
+  "subcategory": "arch",
+  "description": "Original TerraForge Update 5 modern arch asset.",
+  "visual": {
+    "style": "original_terraforge_voxel",
+    "geometry": {
+      "shape": "arch",
+      "default_size": [
+        1,
+        1,
+        1
+      ],
+      "detail_level": "medium"
+    },
+    "material": "concrete",
+    "texture_id": "tf5_tex_tf5_modern_arch",
+    "texture_rules": {
+      "must_be_original": true,
+      "tileable": true,
+      "avoid_external_game_texture_references": true
+    }
+  },
+  "physical_properties": {
+    "hardness": 2.0,
+    "friction": 0.8,
+    "transparent": false,
+    "emission_level": 0,
+    "material_type": "concrete",
+    "collision": "solid"
+  },
+  "mining_properties": {
+    "preferred_tool": "pickaxe",
+    "minimum_harvest_level": 1,
+    "drop": "modern_arch",
+    "drop_count": 1,
+    "requires_correct_tool_for_full_drop": true,
+    "sound_profile": "stone"
+  },
+  "rendering": {
+    "render_class": "opaque",
+    "emissive": false,
+    "casts_shadow": true,
+    "supports_instancing": true,
+    "lod": [
+      "near",
+      "mid",
+      "far"
+    ]
+  },
+  "placement": {
+    "rotatable": true,
+    "grid_aligned": true,
+    "supports_survival": true,
+    "supports_creative": true
+  },
+  "tags": [
+    "architectural_component",
+    "arch"
+  ]
+}

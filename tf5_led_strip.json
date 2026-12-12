@@ -1,0 +1,64 @@
+{
+  "asset_id": "tf5_led_strip",
+  "display_name": "LED Strip",
+  "asset_type": "block",
+  "category": "futuristic",
+  "subcategory": "architectural",
+  "description": "Original TerraForge Update 5 led strip asset.",
+  "visual": {
+    "style": "original_terraforge_voxel",
+    "geometry": {
+      "shape": "thin_panel",
+      "default_size": [
+        1,
+        1,
+        1
+      ],
+      "detail_level": "medium"
+    },
+    "material": "composite",
+    "texture_id": "tf5_tex_tf5_led_strip",
+    "texture_rules": {
+      "must_be_original": true,
+      "tileable": true,
+      "avoid_external_game_texture_references": true
+    }
+  },
+  "physical_properties": {
+    "hardness": 0.8,
+    "friction": 0.8,
+    "transparent": false,
+    "emission_level": 9,
+    "material_type": "composite",
+    "collision": "solid"
+  },
+  "mining_properties": {
+    "preferred_tool": "pickaxe",
+    "minimum_harvest_level": 0,
+    "drop": "led_strip",
+    "drop_count": 1,
+    "requires_correct_tool_for_full_drop": true,
+    "sound_profile": "technology"
+  },
+  "rendering": {
+    "render_class": "opaque",
+    "emissive": true,
+    "casts_shadow": true,
+    "supports_instancing": true,
+    "lod": [
+      "near",
+      "mid",
+      "far"
+    ]
+  },
+  "placement": {
+    "rotatable": true,
+    "grid_aligned": true,
+    "supports_survival": true,
+    "supports_creative": true
+  },
+  "tags": [
+    "futuristic",
+    "architectural"
+  ]
+}

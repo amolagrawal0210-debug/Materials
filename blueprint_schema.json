@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TerraForge HoloBuild Blueprint Specification",
+  "type": "object",
+  "required": [
+    "blueprint_id",
+    "name",
+    "category",
+    "dimensions",
+    "palette",
+    "blocks",
+    "material_requirements",
+    "hologram",
+    "construction"
+  ],
+  "properties": {
+    "blueprint_id": {
+      "type": "string"
+    },
+    "name": {
+      "type": "string"
+    },
+    "category": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "format": {
+      "const": "terraforge_voxel_blueprint_spec"
+    },
+    "dimensions": {
+      "type": "object"
+    },
+    "palette": {
+      "type": "object"
+    },
+    "blocks": {
+      "type": "array"
+    },
+    "material_requirements": {
+      "type": "object"
+    },
+    "hologram": {
+      "type": "object"
+    },
+    "construction": {
+      "type": "object"
+    }
+  }
+}

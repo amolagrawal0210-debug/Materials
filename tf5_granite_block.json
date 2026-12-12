@@ -1,0 +1,64 @@
+{
+  "asset_id": "tf5_granite_block",
+  "display_name": "Granite Block",
+  "asset_type": "block",
+  "category": "construction",
+  "subcategory": "modern",
+  "description": "Original TerraForge Update 5 granite block asset.",
+  "visual": {
+    "style": "original_terraforge_voxel",
+    "geometry": {
+      "shape": "cube",
+      "default_size": [
+        1,
+        1,
+        1
+      ],
+      "detail_level": "medium"
+    },
+    "material": "granite",
+    "texture_id": "tf5_tex_tf5_granite_block",
+    "texture_rules": {
+      "must_be_original": true,
+      "tileable": true,
+      "avoid_external_game_texture_references": true
+    }
+  },
+  "physical_properties": {
+    "hardness": 2.8,
+    "friction": 0.8,
+    "transparent": false,
+    "emission_level": 0,
+    "material_type": "granite",
+    "collision": "solid"
+  },
+  "mining_properties": {
+    "preferred_tool": "pickaxe",
+    "minimum_harvest_level": 1,
+    "drop": "granite_block",
+    "drop_count": 1,
+    "requires_correct_tool_for_full_drop": true,
+    "sound_profile": "stone"
+  },
+  "rendering": {
+    "render_class": "opaque",
+    "emissive": false,
+    "casts_shadow": true,
+    "supports_instancing": true,
+    "lod": [
+      "near",
+      "mid",
+      "far"
+    ]
+  },
+  "placement": {
+    "rotatable": false,
+    "grid_aligned": true,
+    "supports_survival": true,
+    "supports_creative": true
+  },
+  "tags": [
+    "construction",
+    "modern"
+  ]
+}

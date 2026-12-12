@@ -1,0 +1,64 @@
+{
+  "asset_id": "tf5_garden_soil",
+  "display_name": "Garden Soil",
+  "asset_type": "block",
+  "category": "decoration",
+  "subcategory": "natural",
+  "description": "Original TerraForge Update 5 garden soil asset.",
+  "visual": {
+    "style": "original_terraforge_voxel",
+    "geometry": {
+      "shape": "cube",
+      "default_size": [
+        1,
+        1,
+        1
+      ],
+      "detail_level": "medium"
+    },
+    "material": "soil",
+    "texture_id": "tf5_tex_tf5_garden_soil",
+    "texture_rules": {
+      "must_be_original": true,
+      "tileable": true,
+      "avoid_external_game_texture_references": true
+    }
+  },
+  "physical_properties": {
+    "hardness": 0.5,
+    "friction": 0.8,
+    "transparent": false,
+    "emission_level": 0,
+    "material_type": "soil",
+    "collision": "solid"
+  },
+  "mining_properties": {
+    "preferred_tool": "shovel",
+    "minimum_harvest_level": 0,
+    "drop": "garden_soil",
+    "drop_count": 1,
+    "requires_correct_tool_for_full_drop": true,
+    "sound_profile": "soil"
+  },
+  "rendering": {
+    "render_class": "opaque",
+    "emissive": false,
+    "casts_shadow": true,
+    "supports_instancing": true,
+    "lod": [
+      "near",
+      "mid",
+      "far"
+    ]
+  },
+  "placement": {
+    "rotatable": false,
+    "grid_aligned": true,
+    "supports_survival": true,
+    "supports_creative": true
+  },
+  "tags": [
+    "decoration",
+    "natural"
+  ]
+}

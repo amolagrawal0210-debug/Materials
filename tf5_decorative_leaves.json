@@ -1,0 +1,64 @@
+{
+  "asset_id": "tf5_decorative_leaves",
+  "display_name": "Decorative Leaves",
+  "asset_type": "block",
+  "category": "decoration",
+  "subcategory": "natural",
+  "description": "Original TerraForge Update 5 decorative leaves asset.",
+  "visual": {
+    "style": "original_terraforge_voxel",
+    "geometry": {
+      "shape": "foliage",
+      "default_size": [
+        1,
+        1,
+        1
+      ],
+      "detail_level": "medium"
+    },
+    "material": "leaves",
+    "texture_id": "tf5_tex_tf5_decorative_leaves",
+    "texture_rules": {
+      "must_be_original": true,
+      "tileable": true,
+      "avoid_external_game_texture_references": true
+    }
+  },
+  "physical_properties": {
+    "hardness": 0.2,
+    "friction": 0.8,
+    "transparent": false,
+    "emission_level": 0,
+    "material_type": "leaves",
+    "collision": "solid"
+  },
+  "mining_properties": {
+    "preferred_tool": "shears",
+    "minimum_harvest_level": 0,
+    "drop": "decorative_leaves",
+    "drop_count": 1,
+    "requires_correct_tool_for_full_drop": true,
+    "sound_profile": "foliage"
+  },
+  "rendering": {
+    "render_class": "opaque",
+    "emissive": false,
+    "casts_shadow": true,
+    "supports_instancing": true,
+    "lod": [
+      "near",
+      "mid",
+      "far"
+    ]
+  },
+  "placement": {
+    "rotatable": true,
+    "grid_aligned": true,
+    "supports_survival": true,
+    "supports_creative": true
+  },
+  "tags": [
+    "decoration",
+    "natural"
+  ]
+}

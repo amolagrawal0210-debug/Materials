@@ -1,0 +1,64 @@
+{
+  "asset_id": "tf5_blue_glass",
+  "display_name": "Blue Glass",
+  "asset_type": "block",
+  "category": "glass",
+  "subcategory": "architectural",
+  "description": "Original TerraForge Update 5 blue glass asset.",
+  "visual": {
+    "style": "original_terraforge_voxel",
+    "geometry": {
+      "shape": "panel",
+      "default_size": [
+        1,
+        1,
+        1
+      ],
+      "detail_level": "medium"
+    },
+    "material": "glass",
+    "texture_id": "tf5_tex_tf5_blue_glass",
+    "texture_rules": {
+      "must_be_original": true,
+      "tileable": true,
+      "avoid_external_game_texture_references": true
+    }
+  },
+  "physical_properties": {
+    "hardness": 0.5,
+    "friction": 0.8,
+    "transparent": true,
+    "emission_level": 0,
+    "material_type": "glass",
+    "collision": "solid"
+  },
+  "mining_properties": {
+    "preferred_tool": "pickaxe",
+    "minimum_harvest_level": 0,
+    "drop": "blue_glass",
+    "drop_count": 1,
+    "requires_correct_tool_for_full_drop": true,
+    "sound_profile": "glass"
+  },
+  "rendering": {
+    "render_class": "transparent",
+    "emissive": false,
+    "casts_shadow": false,
+    "supports_instancing": true,
+    "lod": [
+      "near",
+      "mid",
+      "far"
+    ]
+  },
+  "placement": {
+    "rotatable": true,
+    "grid_aligned": true,
+    "supports_survival": true,
+    "supports_creative": true
+  },
+  "tags": [
+    "glass",
+    "architectural"
+  ]
+}

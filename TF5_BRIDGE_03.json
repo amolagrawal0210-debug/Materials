@@ -1,0 +1,7563 @@
+{
+  "blueprint_id": "TF5_BRIDGE_03",
+  "name": "Suspension Bridge",
+  "category": "bridge",
+  "version": "1.0.0",
+  "format": "terraforge_voxel_blueprint_spec",
+  "origin": "normalized_min_corner",
+  "dimensions": {
+    "width": 44,
+    "height": 12,
+    "depth": 11
+  },
+  "rotation_support": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "mirror_support": false,
+  "palette": {
+    "accent": {
+      "asset_id": "tf5_futuristic_metal",
+      "fallback_role": "existing_decorative_or_metal_block"
+    },
+    "metal_floor": {
+      "asset_id": "tf5_metal_floor_plate",
+      "fallback_role": "new_metal_floor"
+    },
+    "pillar": {
+      "asset_id": "tf5_decorative_pillar",
+      "fallback_role": "new_pillar_component"
+    },
+    "railing": {
+      "asset_id": "tf5_glass_railing",
+      "fallback_role": "new_railing_component"
+    }
+  },
+  "blocks": [
+    {
+      "position": [
+        0,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        1,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        1,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        1,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        1,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        1,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        1,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        1,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        1,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        1,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        1,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        1,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        3,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        3,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        3,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        3,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        3,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        3,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        3,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        3,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        3,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        3,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        3,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        4,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        4,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        4,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        4,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        4,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        4,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        4,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        4,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        4,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        4,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        4,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        6,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        6,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        6,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        6,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        6,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        6,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        6,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        6,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        6,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        6,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        6,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        7,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        7,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        7,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        7,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        7,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        7,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        7,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        7,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        7,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        7,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        7,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        8,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        8,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        8,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        8,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        8,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        8,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        8,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        8,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        8,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        8,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        8,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        9,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        9,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        9,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        9,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        9,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        9,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        9,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        9,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        9,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        9,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        9,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        11,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        11,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        11,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        11,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        11,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        11,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        11,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        11,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        11,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        11,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        11,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        12,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        12,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        12,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        12,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        12,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        12,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        12,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        12,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        12,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        12,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        12,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        13,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        13,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        13,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        13,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        13,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        13,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        13,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        13,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        13,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        13,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        13,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        14,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        14,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        14,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        14,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        14,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        14,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        14,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        14,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        14,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        14,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        14,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        16,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        16,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        16,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        16,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        16,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        16,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        16,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        16,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        16,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        16,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        16,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        17,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        17,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        17,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        17,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        17,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        17,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        17,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        17,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        17,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        17,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        17,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        18,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        18,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        18,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        18,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        18,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        18,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        18,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        18,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        18,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        18,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        18,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        19,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        19,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        19,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        19,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        19,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        19,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        19,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        19,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        19,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        19,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        19,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        21,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        21,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        21,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        21,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        21,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        21,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        21,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        21,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        21,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        21,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        21,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        22,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        22,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        22,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        22,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        22,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        22,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        22,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        22,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        22,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        22,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        22,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        23,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        23,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        23,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        23,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        23,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        23,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        23,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        23,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        23,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        23,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        23,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        24,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        24,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        24,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        24,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        24,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        24,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        24,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        24,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        24,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        24,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        24,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        26,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        26,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        26,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        26,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        26,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        26,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        26,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        26,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        26,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        26,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        26,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        27,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        27,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        27,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        27,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        27,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        27,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        27,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        27,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        27,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        27,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        27,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        28,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        28,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        28,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        28,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        28,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        28,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        28,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        28,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        28,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        28,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        28,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        29,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        29,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        29,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        29,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        29,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        29,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        29,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        29,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        29,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        29,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        29,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        31,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        31,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        31,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        31,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        31,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        31,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        31,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        31,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        31,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        31,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        31,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        32,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        32,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        32,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        32,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        32,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        32,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        32,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        32,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        32,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        32,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        32,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        33,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        33,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        33,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        33,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        33,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        33,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        33,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        33,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        33,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        33,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        33,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        34,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        34,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        34,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        34,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        34,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        34,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        34,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        34,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        34,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        34,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        34,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        36,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        36,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        36,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        36,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        36,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        36,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        36,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        36,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        36,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        36,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        36,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        37,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        37,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        37,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        37,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        37,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        37,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        37,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        37,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        37,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        37,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        37,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        38,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        38,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        38,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        38,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        38,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        38,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        38,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        38,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        38,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        38,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        38,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        39,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        39,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        39,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        39,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        39,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        39,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        39,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        39,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        39,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        39,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        39,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        42,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        42,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        42,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        42,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        42,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        42,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        42,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        42,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        42,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        42,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        42,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        43,
+        4,
+        1
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        43,
+        4,
+        2
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        43,
+        4,
+        3
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        43,
+        4,
+        4
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        43,
+        4,
+        5
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        43,
+        4,
+        6
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        43,
+        4,
+        7
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        43,
+        4,
+        8
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        43,
+        4,
+        9
+      ],
+      "palette": "metal_floor",
+      "rotation": 0
+    },
+    {
+      "position": [
+        43,
+        5,
+        0
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        43,
+        5,
+        10
+      ],
+      "palette": "railing",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        0,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        1,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        2,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        3,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        0,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        1,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        2,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        3,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        0,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        1,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        2,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        3,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        0,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        1,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        2,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        3,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        0,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        1,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        2,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        3,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        0,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        1,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        2,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        3,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        0,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        1,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        2,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        3,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        0,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        1,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        2,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        3,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        0,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        1,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        2,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        0,
+        3,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        0,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        1,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        2,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        3,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        0,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        1,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        2,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        3,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        0,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        1,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        2,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        3,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        0,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        1,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        2,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        3,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        0,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        1,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        2,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        3,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        0,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        1,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        2,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        3,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        0,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        1,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        2,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        3,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        0,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        1,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        2,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        3,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        0,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        1,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        2,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        5,
+        3,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        0,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        1,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        2,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        3,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        0,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        1,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        2,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        3,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        0,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        1,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        2,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        3,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        0,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        1,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        2,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        3,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        0,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        1,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        2,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        3,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        0,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        1,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        2,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        3,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        0,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        1,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        2,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        3,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        0,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        1,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        2,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        3,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        0,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        1,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        2,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        10,
+        3,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        0,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        1,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        2,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        3,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        0,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        1,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        2,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        3,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        0,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        1,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        2,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        3,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        0,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        1,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        2,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        3,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        0,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        1,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        2,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        3,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        0,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        1,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        2,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        3,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        0,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        1,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        2,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        3,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        0,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        1,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        2,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        3,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        0,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        1,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        2,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        15,
+        3,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        0,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        1,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        2,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        3,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        0,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        1,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        2,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        3,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        0,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        1,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        2,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        3,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        0,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        1,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        2,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        3,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        0,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        1,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        2,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        3,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        0,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        1,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        2,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        3,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        0,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        1,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        2,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        3,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        0,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        1,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        2,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        3,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        0,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        1,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        2,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        20,
+        3,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        0,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        1,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        2,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        3,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        0,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        1,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        2,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        3,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        0,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        1,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        2,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        3,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        0,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        1,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        2,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        3,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        0,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        1,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        2,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        3,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        0,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        1,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        2,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        3,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        0,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        1,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        2,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        3,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        0,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        1,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        2,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        3,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        0,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        1,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        2,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        25,
+        3,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        0,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        1,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        2,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        3,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        0,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        1,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        2,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        3,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        0,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        1,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        2,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        3,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        0,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        1,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        2,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        3,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        0,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        1,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        2,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        3,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        0,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        1,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        2,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        3,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        0,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        1,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        2,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        3,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        0,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        1,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        2,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        3,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        0,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        1,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        2,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        30,
+        3,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        0,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        1,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        2,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        3,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        0,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        1,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        2,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        3,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        0,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        1,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        2,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        3,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        0,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        1,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        2,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        3,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        0,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        1,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        2,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        3,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        0,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        1,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        2,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        3,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        0,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        1,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        2,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        3,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        0,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        1,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        2,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        3,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        0,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        1,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        2,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        35,
+        3,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        0,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        1,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        2,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        3,
+        1
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        0,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        1,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        2,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        3,
+        2
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        0,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        1,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        2,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        3,
+        3
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        0,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        1,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        2,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        3,
+        4
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        0,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        1,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        2,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        3,
+        5
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        0,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        1,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        2,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        3,
+        6
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        0,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        1,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        2,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        3,
+        7
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        0,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        1,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        2,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        3,
+        8
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        0,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        1,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        2,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        40,
+        3,
+        9
+      ],
+      "palette": "pillar",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        6,
+        0
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        7,
+        0
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        8,
+        0
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        9,
+        0
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        10,
+        0
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        11,
+        0
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        6,
+        10
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        7,
+        10
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        8,
+        10
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        9,
+        10
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        10,
+        10
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        2,
+        11,
+        10
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        6,
+        0
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        7,
+        0
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        8,
+        0
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        9,
+        0
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        10,
+        0
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        11,
+        0
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        6,
+        10
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        7,
+        10
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        8,
+        10
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        9,
+        10
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        10,
+        10
+      ],
+      "palette": "accent",
+      "rotation": 0
+    },
+    {
+      "position": [
+        41,
+        11,
+        10
+      ],
+      "palette": "accent",
+      "rotation": 0
+    }
+  ],
+  "material_requirements": {
+    "accent": 24,
+    "metal_floor": 396,
+    "pillar": 324,
+    "railing": 88
+  },
+  "block_count": 832,
+  "construction": {
+    "mode": "staged",
+    "suggested_stages": [
+      "foundation",
+      "structure",
+      "walls_and_openings",
+      "roof_and_exterior",
+      "decoration"
+    ],
+    "survival_consumes_exact_materials": true,
+    "creative_instant_build_allowed": true
+  },
+  "hologram": {
+    "preview_opacity": 0.45,
+    "valid_placement_color": "blue",
+    "invalid_placement_color": "red",
+    "show_missing_materials": true,
+    "show_collision_preview": true,
+    "local_rendering_no_ai_api": true
+  },
+  "validation": {
+    "requires_palette_id_mapping": true,
+    "check_world_bounds": true,
+    "check_replaceable_space": true,
+    "check_player_overlap": true,
+    "check_inventory_before_consumption": true,
+    "deduplicate_reward_or_material_transactions": true
+  }
+}
